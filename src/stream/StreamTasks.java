@@ -1,3 +1,5 @@
+package stream;
+
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
@@ -8,7 +10,7 @@ public class StreamTasks {
         ArrayList<String> strings = new ArrayList<>(List.of("1", "8", "7", "55", "8", "82", "77", "658", "8"));
 
         Map<Boolean, List<Integer>> collect = strings.stream()
-                .map(s -> Integer.valueOf(s))
+                .map(Integer::valueOf)
                 .collect(Collectors.partitioningBy(i -> i % 2 == 0));
 
         System.out.println(collect);

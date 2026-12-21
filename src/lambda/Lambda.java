@@ -1,3 +1,5 @@
+package lambda;
+
 public class Lambda {
     static void main() {
         System.out.println(calculate(21, 3, (a, b) -> a+b));
